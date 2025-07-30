@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiplayer Chess</title>
+  <!-- Chessboard.js board styling with CDN fallback -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css" onerror="this.onerror=null;this.href='chessboard-1.0.0.css';" />
+  <!-- Your custom styles (optional) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Multiplayer Chess</h1>
+  <div id="board" style="width: 400px"></div>
+  <div id="status"></div>
+  <button id="resetBtn">Reset Game</button>
+
+  <!-- Socket.IO for multiplayer functionality -->
+  <script src="/socket.io/socket.io.js"></script>
+  <!-- Chess.js logic with CDN fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/chess.js@0.13.4/chess.min.js" onerror="this.onerror=null;this.src='chess.min.js';"></script>
+  <!-- Chessboard.js UI with CDN fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js" onerror="this.onerror=null;this.src='chessboard-1.0.0.min.js';"></script>
+  <!-- Your main frontend JS -->
+  <script src="client.js"></script>
+</body>
+</html>
